@@ -1,0 +1,41 @@
+{
+  "name": "Research · Ethanol parity",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_fuel_prices_pump_by_state",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_FUEL_PRICES_PUMP_BY_STATE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    },
+    {
+      "name": "research_indicators",
+      "args": [],
+      "env": {
+        "DATA_EXTRATOS_INDICATOR_FAMILY": "ethanol_parity"
+      },
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "RESEARCH_ETHANOL_PARITY.csv",
+          "RESEARCH_ETHANOL_PARITY.csv.lineage.json"
+        ],
+        "assets": []
+      },
+      "required": [
+        "RESEARCH_ETHANOL_PARITY.csv",
+        "RESEARCH_ETHANOL_PARITY.csv.lineage.json"
+      ]
+    }
+  ]
+}
